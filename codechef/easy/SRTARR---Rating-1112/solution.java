@@ -1,34 +1,27 @@
-import java.io.BufferedReader;
-import java.io.InputStreamReader;
-import java.io.IOException;
-import java.util.StringTokenizer;
+
+import java.util.Scanner;
 
 class Codechef {
-    public static void main(String[] args) throws IOException {
-        BufferedReader br = new BufferedReader(new InputStreamReader(System.in));
-        StringTokenizer st = null;
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
 
-        // Read number of test cases
-        String line = br.readLine();
-        if (line == null) return;
-        int t = Integer.parseInt(line.trim());
-
-        StringBuilder out = new StringBuilder();
+        int t = sc.nextInt();
 
         while (t-- > 0) {
-            int n = Integer.parseInt(br.readLine().trim());
-            String s = br.readLine().trim();
+            int n = sc.nextInt();
+            String s = sc.next();
 
             int count = 0;
+
             for (int i = 0; i < n - 1; i++) {
                 if (s.charAt(i) == '1' && s.charAt(i + 1) == '0') {
                     count++;
                 }
             }
 
-            out.append(count).append("\n");
+            System.out.println(Math.min(2, count));
         }
 
-        System.out.print(out);
+        sc.close();
     }
 }
