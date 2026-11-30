@@ -65,7 +65,7 @@ It can be proven that this string cannot be sorted in less than $2$ operations.
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-11-30T08:48:42.340Z  
+**Submitted:** 2026-11-30T08:48:08.458Z  
 
 ```java
 import java.io.BufferedReader;
