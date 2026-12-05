@@ -39,12 +39,11 @@ The digits in this string are 1, 2, 3 and 1. Hence, the sum of all of them is 7.
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-05T20:12:32.898Z  
+**Submitted:** 2026-12-05T20:11:37.292Z  
 
 ```java
 
 import java.util.Scanner;
-
 class Main {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
@@ -57,18 +56,6 @@ class Main {
 
             for (int i = 0; i < s.length(); i++) {
                 char ch = s.charAt(i);
-
-                if (Character.isDigit(ch)) {
-                    sum += ch - '0';
-                }
-            }
-
-            System.out.println(sum);
-        }
-
-        sc.close();
-    }
-}
 
 ```
 
