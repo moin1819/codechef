@@ -1,32 +1,28 @@
-import java.util.*;
-class Main {
-    static int sumOfDigits(int num) {
-        int sum = 0;
-        while (num > 0) {
-            sum += num % 10;
-            num /= 10;
-        }
-        return sum;
-    }
-    public static void main(String[] args) {
-        Scanner sc = new Scanner(System.in);
-        int t = sc.nextInt();
-        while (t-- > 0) {
-            int n = sc.nextInt();
-            int[] a = new int[n];
-            for (int i = 0; i < n; i++) {
-                a[i] = sc.nextInt();
+import java.util.Scanner;
+
+class Codechef
+{
+    public static void main (String[] args) throws java.lang.Exception
+    {
+        Scanner scanner = new Scanner(System.in);
+        
+        // Read the number of test cases
+        if (scanner.hasNextInt()) {
+            int t = scanner.nextInt();
+            
+            // Loop through each test case
+            while (t-- > 0) {
+                int n = scanner.nextInt();
+                int x = scanner.nextInt();
+                
+                // Calculate the cyclic value
+                int result = x % (n + 1);
+                
+                // Print the result
+                System.out.println(result);
             }
-            int max = 0;
-            for (int i = 0; i < n; i++) {
-                for (int j = i + 1; j < n; j++) {
-                    int product = a[i] * a[j];
-                    int sum = sumOfDigits(product);
-                    max = Math.max(max, sum);
-                }
-            }
-            System.out.println(max);
         }
-        sc.close();
+        
+        scanner.close();
     }
 }
