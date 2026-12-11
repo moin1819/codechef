@@ -2,7 +2,7 @@
 
 # 🧠 Coding Solutions
 
-![Total Solved](https://img.shields.io/badge/Total_Solved-621-blue?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Total_Solved-622-blue?style=for-the-badge)
 ![Streak](https://img.shields.io/badge/Streak-7_days-orange?style=for-the-badge)
 ![Last Synced](https://img.shields.io/badge/Last_Synced-12--11--2026-green?style=for-the-badge)
 
@@ -16,16 +16,16 @@
 
 | Difficulty | Solved |
 |:---:|:---:|
-| 🟢 Easy | **232** |
+| 🟢 Easy | **233** |
 | 🟡 Medium | **325** |
 | 🔴 Hard | **64** |
-| **Total** | **621** |
+| **Total** | **622** |
 
 ## 🛠️ Languages
 
 | Language | Solutions |
 |:---:|:---:|
-| Java | **411** |
+| Java | **412** |
 | Python | **129** |
 | C++ | **34** |
 | c_cpp | **22** |
