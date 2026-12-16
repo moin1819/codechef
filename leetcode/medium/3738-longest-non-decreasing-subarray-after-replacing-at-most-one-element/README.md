@@ -49,63 +49,47 @@ All elements in `nums` are equal, so it is already non-decreasing and the entire
 
 **Language:** Java  
 **Runtime:** 18 ms (beats 37.19%)  
-**Memory:** 116.9 MB (beats 64.63%)  
-**Submitted:** 2026-12-16T06:21:28.793Z  
+**Memory:** 116.9 MB (beats 53.66%)  
+**Submitted:** 2026-12-16T06:24:31.055Z  
 
 ```java
-
 class Solution {
-    public int longestSubarray(int[] nums) {
-
+    public int longestSubarray(int[] nums){
         int n = nums.length;
-
         int[] left = new int[n];
         int[] right = new int[n];
-
         left[0] = 1;
-
-        for (int i = 1; i < n; i++) {
-            if (nums[i] >= nums[i - 1]) {
+        for (int i = 1; i < n; i++){
+            if (nums[i] >= nums[i - 1]){
                 left[i] = left[i - 1] + 1;
-            } else {
+            }else{
                 left[i] = 1;
             }
         }
-
         right[n - 1] = 1;
-
-        for (int i = n - 2; i >= 0; i--) {
-            if (nums[i] <= nums[i + 1]) {
+        for (int i = n - 2; i >= 0; i--){
+            if (nums[i] <= nums[i + 1]){
                 right[i] = right[i + 1] + 1;
-            } else {
+            }else{
                 right[i] = 1;
             }
         }
-
         int ans = 1;
-
-        // At most one replacement
-        for (int i = 0; i < n; i++) {
-
+        for (int i = 0; i < n; i++){
             ans = Math.max(ans, left[i]);
             ans = Math.max(ans, right[i]);
-
-            if (i > 0) {
+            if (i > 0){
                 ans = Math.max(ans, left[i - 1] + 1);
             }
-
-            if (i < n - 1) {
+            if (i < n - 1){
                 ans = Math.max(ans, right[i + 1] + 1);
             }
-
             if (i > 0 && i < n - 1 &&
-                nums[i - 1] <= nums[i + 1]) {
-
+                nums[i - 1] <= nums[i + 1]){
                 ans = Math.max(ans,
                     left[i - 1] + 1 + right[i + 1]);
             }
         }
-
         return ans;
     }
 }
