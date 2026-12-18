@@ -56,25 +56,23 @@ The minimum total cost possible can be achieved by dividing `nums` into subarray
 
 **Language:** Java  
 **Runtime:** 29 ms (beats 82.05%)  
-**Memory:** 46.5 MB (beats 61.54%)  
-**Submitted:** 2026-12-18T09:01:03.953Z  
+**Memory:** 46.7 MB (beats 35.90%)  
+**Submitted:** 2026-12-18T09:01:24.511Z  
 
 ```java
-class Solution {
-    public long minimumCost(int[] nums, int[] cost, int k) {
+class Solution{
+    public long minimumCost(int[] nums, int[] cost, int k){
         int n = nums.length;
         long[] N = new long[n + 1], S = new long[n + 1], dp = new long[n + 1];
         for (int i = 0; i < n; i++)
-            N[i + 1] = N[i] + nums[i];  // N[i] = sum(nums[:i])
+            N[i + 1] = N[i] + nums[i];  
         for (int i = n - 1; i >= 0; i--)
-            S[i] = S[i + 1] + cost[i];  // S[i] = sum(cost[i:])
-
+            S[i] = S[i + 1] + cost[i];  
         for (int j = 1; j <= n; j++) {
             dp[j] = Long.MAX_VALUE;
             for (int i = 0; i < j; i++)
                 dp[j] = Math.min(dp[j], dp[i] + (N[j] - N[i] + k) * S[i]);
         }
-
         return dp[n];
     }
 }
