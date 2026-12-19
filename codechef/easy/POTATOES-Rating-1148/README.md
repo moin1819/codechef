@@ -1,0 +1,94 @@
+# POTATOES - Rating 1148
+
+![Difficulty](https://img.shields.io/badge/Difficulty-Easy-green)
+
+## Problem
+
+### Farmer Feb
+
+ 
+
+Farmer Feb has three fields with potatoes planted in them. He harvested **x** potatoes from the first field, **y** potatoes from the second field and is yet to harvest potatoes from the third field. Feb is very superstitious and believes that if the sum of potatoes he harvests from the three fields is a prime number (http://en.wikipedia.org/wiki/Prime_number), he'll make a huge profit. Please help him by calculating for him the minimum number of potatoes that if harvested from the third field will make the sum of potatoes prime. At least one potato should be harvested from the third field.
+
+### Input
+
+The first line of the input contains an integer **T** denoting the number of test cases. Each of the next **T** lines contain 2 integers separated by single space: **x** and **y**.
+
+ 
+
+### Output
+
+For each test case, output a single line containing the answer.
+
+ 
+
+### Constraints
+- **1** ≤  **T** ≤  **1000** 
+- **1** ≤  **x** ≤  **1000** 
+- **1** ≤  **y** ≤  **1000** 
+
+ 
+
+### Sample 1:
+Input
+Output
+```
+2
+1 3
+4 3
+```
+```
+1
+4
+```
+### Explanation:
+
+In example case 1: the farmer harvested a potato from the first field and 3 potatoes from the second field. The sum is 4. If he is able to harvest a potato from the third field, that will make the sum 5, which is prime. Hence the answer is 1(he needs one more potato to make the sum of harvested potatoes prime.)
+
+## Solution
+
+**Language:** Java  
+**Runtime:** 0.16 s  
+**Memory:** N/A  
+**Submitted:** 2026-12-19T16:19:57.463Z  
+
+```java
+import java.util.*;
+import java.lang.*;
+import java.io.*;
+class Codechef{
+    public static boolean isPrime(int n){
+        if (n <= 1) return false;
+        for (int i = 2; i * i <= n; i++){
+            if (n % i == 0) {
+                return false;
+            }
+        }
+        return true;
+    }
+	public static void main (String[] args) throws java.lang.Exception{
+		Scanner scanner = new Scanner(System.in);
+		if (scanner.hasNextInt()){
+    		int t = scanner.nextInt();
+    		while (t-- > 0){
+    		    int x = scanner.nextInt();
+    		    int y = scanner.nextInt();
+    		    int sum = x + y;
+    		    int z = 1;
+    		    while (true) {
+    		        if (isPrime(sum + z)){
+    		            System.out.println(z);
+    		            break;
+    		        }
+    		        z++;
+    		    }
+    		}
+		}
+		scanner.close();
+	}
+}
+```
+
+---
+
+[View on CodeChef](https://www.codechef.com/problems/POTATOES)
