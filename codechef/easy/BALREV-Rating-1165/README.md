@@ -52,46 +52,34 @@ Output
 ## Solution
 
 **Language:** Java  
-**Runtime:** 0.60 s  
+**Runtime:** 0.70 s  
 **Memory:** N/A  
-**Submitted:** 2026-12-24T03:23:43.348Z  
+**Submitted:** 2026-12-24T03:24:05.547Z  
 
 ```java
-
 import java.util.Scanner;
-
 class Codechef {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
-
         int t = sc.nextInt();
-
         while (t-- > 0) {
             int n = sc.nextInt();
             String s = sc.next();
-
             int zeros = 0;
-
             for (int i = 0; i < n; i++) {
                 if (s.charAt(i) == '0') {
                     zeros++;
                 }
             }
-
             int ones = n - zeros;
-
             for (int i = 0; i < zeros; i++) {
                 System.out.print("0");
             }
-
             for (int i = 0; i < ones; i++) {
                 System.out.print("1");
             }
-
             System.out.println();
         }
-
-        sc.close();
     }
 }
 
