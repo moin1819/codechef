@@ -44,20 +44,17 @@ Output: 1
 
 **Language:** Java  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 111 MB (beats 22.38%)  
-**Submitted:** 2026-12-31T02:10:06.996Z  
+**Memory:** 110.8 MB (beats 23.08%)  
+**Submitted:** 2026-12-31T02:10:48.560Z  
 
 ```java
-
-class Solution {
-    public int findCenter(int[][] edges) {
+class Solution{
+    public int findCenter(int[][] edges){
         int a = edges[0][0];
         int b = edges[0][1];
-
-        if (edges[1][0] == a || edges[1][1] == a) {
+        if (edges[1][0] == a || edges[1][1] == a){
             return a;
         }
-
         return b;
     }
 }
