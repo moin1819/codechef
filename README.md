@@ -4,7 +4,7 @@
 
 # Coding Solutions
 
-![Total Solved](https://img.shields.io/badge/Total_Solved-698-blue?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Total_Solved-699-blue?style=for-the-badge)
 ![Streak](https://img.shields.io/badge/Streak-27_days-orange?style=for-the-badge)
 ![Last Synced](https://img.shields.io/badge/Last_Synced-2026--12--31-green?style=for-the-badge)
 
@@ -18,10 +18,10 @@
 
 | Difficulty | Solved |
 |:---:|:---:|
-| 🟢 Easy | **275** |
+| 🟢 Easy | **276** |
 | 🟡 Medium | **351** |
 | 🔴 Hard | **72** |
-| **Total** | **698** |
+| **Total** | **699** |
 
 ## 🛠️ Languages
 
