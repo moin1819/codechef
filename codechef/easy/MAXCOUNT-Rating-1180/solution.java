@@ -1,22 +1,21 @@
 import java.util.HashMap;
-import java.util.Map;
 class Solution{
-    public int[] mostFrequent(int N, int[] A) {
-        HashMap<Integer, Integer> freq = new HashMap<>();
+    public int[] mostFrequent(int N, int[] A){
+        HashMap<Integer, Integer> map = new HashMap<>();
         int maxFreq = 0;
         int bestElem = Integer.MAX_VALUE;
-        for (int i = 0; i < N; i++) {
+        for (int i = 0; i < N; i++){
             int num = A[i];
-            freq.put(num, freq.getOrDefault(num, 0) + 1);
+
+            map.put(num, map.getOrDefault(num, 0) + 1);
         }
-        for (Map.Entry<Integer, Integer> entry : freq.entrySet()) {
-            int num = entry.getKey();
-            int count = entry.getValue();
-            
+        for (int num : map.keySet()){
+            int count = map.get(num);
             if (count > maxFreq) {
                 maxFreq = count;
                 bestElem = num;
-            } else if (count == maxFreq && num < bestElem) {
+            }
+            else if (count == maxFreq && num < bestElem){
                 bestElem = num;
             }
         }
