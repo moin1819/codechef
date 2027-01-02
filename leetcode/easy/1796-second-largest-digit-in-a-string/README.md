@@ -42,20 +42,20 @@ Explanation: The digits that appear in s are [1]. There is no second largest dig
 **Language:** C++  
 **Runtime:** 0 ms (beats 100.00%)  
 **Memory:** 9.4 MB (beats 52.21%)  
-**Submitted:** 2027-01-02T17:19:51.763Z  
+**Submitted:** 2027-01-02T17:20:19.573Z  
 
 ```cpp
-class Solution {
+class Solution{
 public:
-    int secondHighest(string s) {
+    int secondHighest(string s){
         int first = -1, second = -1;
-        for (auto c : s) {
-            if (isdigit(c)) {
+        for (auto c : s){
+            if (isdigit(c)){
                 int num = c - '0';
-                if (num > first) {
+                if (num > first){
                     second = first;
                     first = num;
-                } else if (num < first && num > second) {
+                }else if(num < first && num > second){
                     second = num;
                 }
             }
